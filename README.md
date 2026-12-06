@@ -58,7 +58,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
-<img width="1534" height="972" alt="image" src="https://github.com/user-attachments/assets/e981a6a6-c8d7-415e-a0b7-7ab9200257ff" />
+<img width="1396" height="886" alt="image" src="https://github.com/user-attachments/assets/21c01719-47af-41d9-86d8-0d3d2bdf5707" />
 
 ### Name: Kishore Kumar P
 ### Register Number: 26002452
